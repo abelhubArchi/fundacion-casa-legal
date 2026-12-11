@@ -1,0 +1,13 @@
+node_modules
+/.svelte-kit
+/build
+/dist
+/.vercel
+.DS_Store
+.env
+.env.*
+!.env.example
+/.claude
+# Imágenes del kit de marketing: se generan con `node marketing/src/build.mjs`
+/marketing/0*/
+/marketing/index.html

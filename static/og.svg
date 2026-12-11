@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1dc9c"/><stop offset=".55" stop-color="#c9a24b"/><stop offset="1" stop-color="#8f6f2a"/></linearGradient>
+    <linearGradient id="gs" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f1dc9c"/><stop offset=".55" stop-color="#c9a24b"/><stop offset="1" stop-color="#8f6f2a"/></linearGradient>
+    <radialGradient id="r" cx=".85" cy=".2" r=".7"><stop offset="0" stop-color="#17573f" stop-opacity=".9"/><stop offset="1" stop-color="#0a0a09" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#0a0a09"/>
+  <rect width="1200" height="630" fill="url(#r)"/>
+  <g transform="translate(930 330) scale(3.4)" fill="none" stroke="url(#gs)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity=".9">
+    <path d="M6 30 L32 8 L58 30"/><path d="M13 25 V56 H51 V25"/><path d="M32 17 V47"/><path d="M20 26 H44"/><path d="M20 26 L15.5 37 H24.5 Z"/><path d="M44 26 L39.5 37 H48.5 Z"/><path d="M26 47 H38"/>
+  </g>
+  <text x="80" y="120" font-family="Menlo, monospace" font-size="22" letter-spacing="6" fill="#c9a24b">FUNDACIÓN · ASESORÍA LEGAL GRATUITA</text>
+  <text x="80" y="270" font-family="Georgia, 'Times New Roman', serif" font-size="96" fill="#f5f1e8">La justicia también</text>
+  <text x="80" y="380" font-family="Georgia, 'Times New Roman', serif" font-size="96" font-style="italic" fill="url(#g)">es una casa abierta.</text>
+  <text x="80" y="520" font-family="Georgia, serif" font-size="44" fill="#f5f1e8">Casa Legal</text>
+  <text x="80" y="560" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#8d8a80">Bolivia · casalegalbolivia.com</text>
+</svg>
