@@ -1,5 +1,5 @@
 /**
- * Genera marketing/index.html: galería local del kit (abrir con doble clic).
+ * Genera marketing-curso/index.html: galería local del kit (abrir con doble clic).
  *   npm run marketing
  */
 import { readdirSync, writeFileSync, statSync } from 'node:fs';
@@ -53,4 +53,4 @@ figcaption a{color:var(--gold2);text-transform:none;white-space:nowrap}small{col
 <p>Sesión en vivo y gratuita · Lunes 21 de diciembre · 20:00. Haz clic en una imagen para verla grande o en “Descargar”. Calendario, textos para copiar, guiones y mensajes de WhatsApp: <a href="GUIA-DE-MARKETING.md">GUIA-DE-MARKETING.md</a>.</p></div>
 ${sections}</body></html>`;
 writeFileSync(resolve(base, 'index.html'), html);
-console.log('marketing/index.html listo');
+console.log('marketing-curso/index.html listo');

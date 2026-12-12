@@ -1,5 +1,5 @@
 /**
- * Genera todo el kit de marketing del curso en marketing/<carpeta>/*.png
+ * Genera todo el kit de marketing del curso en marketing-curso/<carpeta>/*.png
  *   npm run marketing          → todo
  *   npm run marketing feed     → solo las piezas cuyo nombre contenga "feed"
  */
@@ -471,4 +471,4 @@ for (const j of jobs) {
 	await render(j.file, j.w, j.h, j.body);
 	n++;
 }
-console.log(`${n} piezas generadas en marketing/`);
+console.log(`${n} piezas generadas en marketing-curso/`);
