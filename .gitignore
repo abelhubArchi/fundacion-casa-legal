@@ -8,3 +8,6 @@ node_modules
 .env.*
 !.env.example
 /.claude
+# Imágenes del kit de marketing del curso (se generan con `npm run marketing`)
+/marketing-curso/0*/
+/marketing-curso/index.html

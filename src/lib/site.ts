@@ -239,7 +239,7 @@ export const course = {
 	dateLabel: 'Lunes 21 de diciembre',
 	timeLabel: '20:00 hrs · hora de Bolivia',
 	/** Landing del curso (proyecto aparte). En desarrollo apunta al servidor local. */
-	url: import.meta.env.DEV ? 'http://localhost:5191/fundacion/derecho-propietario/' : `${import.meta.env.BASE_PATH_PUBLIC ?? ''}/derecho-propietario/`,
+	url: `${import.meta.env.BASE_PATH_PUBLIC ?? ''}/derecho-propietario/`,
 	topics: ['Folio Real y gravámenes', 'Saneamiento y catastro', 'Lotes, preventas y anticréticos', 'Ruta segura al título'],
 	certificate: 'Examen opcional y Certificado de Valor'
 };

@@ -4,15 +4,15 @@
 	"version": "1.0.0",
 	"type": "module",
 	"scripts": {
+		"start": "vite dev --open /fundacion/",
 		"dev": "vite dev",
 		"build": "vite build",
-		"preview": "vite preview",
-		"prepare": "svelte-kit sync || echo ''",
-		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
-		"build:todo": "node scripts/build-todo.mjs",
 		"build:vercel": "node scripts/vercel-build.mjs",
-		"dev:curso": "cd curso-derecho-propietario && vite dev --port 5191",
-		"marketing": "node curso-derecho-propietario/marketing/src/build.mjs"
+		"preview": "vite preview",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"prepare": "svelte-kit sync || echo ''",
+		"marketing": "node marketing-curso/src/build.mjs && node marketing-curso/src/gallery.mjs",
+		"og:curso": "node scripts/curso/og.mjs"
 	},
 	"devDependencies": {
 		"@sveltejs/adapter-static": "^4.0.1",
@@ -36,9 +36,7 @@
 	},
 	"imports": {
 		"#lib": "./src/lib",
-		"#lib/*": "./src/lib/*",
-		"#curso": "./curso-derecho-propietario/src/lib",
-		"#curso/*": "./curso-derecho-propietario/src/lib/*"
+		"#lib/*": "./src/lib/*"
 	},
 	"engines": {
 		"node": ">=22"

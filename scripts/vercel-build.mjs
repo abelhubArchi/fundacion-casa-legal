@@ -10,8 +10,7 @@ import { cpSync, rmSync, mkdirSync, existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 const base = process.env.BASE_PATH ?? '/fundacion';
-// Fundación + curso (curso-derecho-propietario/ → build/derecho-propietario/)
-execSync('node scripts/build-todo.mjs', { stdio: 'inherit', env: { ...process.env, BASE_PATH: base } });
+execSync('npx vite build', { stdio: 'inherit', env: { ...process.env, BASE_PATH: base } });
 
 const dist = resolve('dist');
 const target = resolve(dist, base.replace(/^\//, ''));

@@ -2,7 +2,7 @@
 
 | Carpeta | Repositorio en GitHub | Ruta en el dominio |
 |---|---|---|
-| `fundacioncasalegal` (con el curso dentro, en `curso-derecho-propietario/`) | `abelhubArchi/fundacion-casa-legal` | `/fundacion/` y `/fundacion/derecho-propietario/` |
+| `fundacioncasalegal` (el curso es una página más: `src/routes/derecho-propietario/`) | `abelhubArchi/fundacion-casa-legal` | `/fundacion/` y `/fundacion/derecho-propietario/` |
 | `hugosantosquelca` | `abelhubArchi/laning-page-imagen-personal` | `/hugosantosquelca/` |
 
 Cada carpeta tiene su `vercel.json`. Vercel no necesita configuración extra: ya sabe qué instalar, qué comando ejecutar (`npm run build:vercel`) y que el resultado queda en `dist/`.
@@ -38,7 +38,7 @@ Las webs están hechas para vivir en las subcarpetas `/fundacion` y `/hugosantos
 Busca los datos que faltan completar:
 
 ```bash
-grep -rn "REEMPLAZAR" src curso-derecho-propietario/src
+grep -rn "REEMPLAZAR" src
 ```
 
 En el curso, el pago está en modo de prueba (`paymentMode: 'demo'`). Cámbialo antes de publicar para cobrar de verdad.

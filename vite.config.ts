@@ -20,11 +20,6 @@ export default defineConfig({
 			paths: { base, relative: false },
 			prerender: {
 				entries: ['*'],
-				// el curso (/derecho-propietario) es otro proyecto: se copia dentro de build/ con `npm run build:todo`
-				handleHttpError: ({ path, message }) => {
-					if (path.startsWith(`${base}/derecho-propietario`)) return;
-					console.warn(message);
-				}
 			}
 		})
 	]

@@ -1,5 +1,7 @@
 @import 'tailwindcss';
-@source not '../curso-derecho-propietario';
+@source not './lib/curso';
+@source not './routes/derecho-propietario';
+@source not '../marketing-curso';
 
 @theme {
 	--color-ink: #0a0a09;

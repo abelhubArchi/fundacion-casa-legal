@@ -136,15 +136,14 @@ grep -rn "REEMPLAZAR\|Propuesta" src
   - Aviso "Nuevo" en el hero.
   - Sección con parallax, contador y botón a la landing del curso.
   - Los datos están en `course` dentro de `src/lib/site.ts`. Pon `show: false` para ocultarlo cuando pase el evento.
-  - El curso vive en `dominio.com/fundacion/derecho-propietario/`. En desarrollo el botón apunta a `http://localhost:5191/fundacion/derecho-propietario/`.
+  - El curso es una página más de este sitio: `dominio.com/fundacion/derecho-propietario/`. Detalles en [CURSO.md](CURSO.md).
 
-### Publicar Fundación + curso juntos
+### Un solo proyecto
 
 ```bash
-npm run build:todo
+npm run start          # abre el sitio en el navegador (Fundación + curso)
+npm run build:vercel   # compila todo en dist/ (lo mismo que ejecuta Vercel)
 ```
 
-- Construye la Fundación y la landing del curso (carpeta `curso-derecho-propietario/` dentro de este proyecto).
-- Copia el curso dentro de `build/derecho-propietario/`.
-- Sube el `build/` completo a `/fundacion/`.
-- `npm run build` solo construye la Fundación, sin el curso.
+- Fundación: `src/routes/(fundacion)/` y `src/lib/`.
+- Curso: `src/routes/derecho-propietario/` y `src/lib/curso/` (con sus propios estilos en `src/lib/curso/app.css`).
