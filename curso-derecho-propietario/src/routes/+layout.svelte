@@ -1,14 +1,14 @@
 <script lang="ts">
 	import '../app.css';
 	import { onMount, type Snippet } from 'svelte';
-	import { gsap, ScrollTrigger, startLenis, scrollToTarget } from '#lib/motion.ts';
-	import { clock, phaseAt } from '#lib/state.svelte.ts';
-	import { waLink } from '#lib/site.ts';
-	import Header from '#lib/components/Header.svelte';
-	import Footer from '#lib/components/Footer.svelte';
-	import Cursor from '#lib/components/Cursor.svelte';
-	import Countdown from '#lib/components/Countdown.svelte';
-	import Icon from '#lib/components/Icon.svelte';
+	import { gsap, ScrollTrigger, startLenis, scrollToTarget } from '#curso/motion.ts';
+	import { clock, phaseAt } from '#curso/state.svelte.ts';
+	import { waLink } from '#curso/site.ts';
+	import Header from '#curso/components/Header.svelte';
+	import Footer from '#curso/components/Footer.svelte';
+	import Cursor from '#curso/components/Cursor.svelte';
+	import Countdown from '#curso/components/Countdown.svelte';
+	import Icon from '#curso/components/Icon.svelte';
 
 	let { children }: { children: Snippet } = $props();
 	let progress: HTMLDivElement;

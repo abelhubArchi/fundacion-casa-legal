@@ -1,9 +1,9 @@
 <script lang="ts">
 	/** Autodiagnóstico: micro-compromiso antes de reservar (no guarda ni envía nada) */
-	import { selfCheck } from '#lib/site.ts';
-	import { fx } from '#lib/fx.ts';
-	import { scrollToTarget } from '#lib/motion.ts';
-	import Icon from '#lib/components/Icon.svelte';
+	import { selfCheck } from '#curso/site.ts';
+	import { fx } from '#curso/fx.ts';
+	import { scrollToTarget } from '#curso/motion.ts';
+	import Icon from '#curso/components/Icon.svelte';
 
 	type A = 'si' | 'no' | 'nose' | null;
 	let answers = $state<A[]>(selfCheck.map(() => null));

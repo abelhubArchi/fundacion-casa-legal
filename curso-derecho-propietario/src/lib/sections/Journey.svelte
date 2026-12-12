@@ -6,7 +6,7 @@
 	 */
 	import { onMount } from 'svelte';
 	import { asset } from '$app/paths';
-	import { gsap, prefersReduced } from '#lib/motion.ts';
+	import { gsap, prefersReduced } from '#curso/motion.ts';
 
 	const steps = [
 		{ k: 'El terreno', t: '¿Existe en el registro?', d: 'Antes que nada: que el lote exista en Derechos Reales y en catastro, con colindancias que coincidan en el papel y en el suelo.' },

@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { site } from '#lib/site.ts';
-	import { absUrl, eventJsonLd, faqJsonLd } from '#lib/seo.ts';
+	import { site } from '#curso/site.ts';
+	import { absUrl, eventJsonLd, faqJsonLd } from '#curso/seo.ts';
 
 	let { title, description = site.description, path = '/' }: { title: string; description?: string; path?: string } = $props();
 

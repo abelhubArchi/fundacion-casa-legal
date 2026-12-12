@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { asset } from '$app/paths';
-	import { site, instructor, foundation } from '#lib/site.ts';
-	import { fx } from '#lib/fx.ts';
-	import Icon from '#lib/components/Icon.svelte';
-	import Seal from '#lib/components/Seal.svelte';
+	import { site, instructor, foundation } from '#curso/site.ts';
+	import { fx } from '#curso/fx.ts';
+	import Icon from '#curso/components/Icon.svelte';
+	import Seal from '#curso/components/Seal.svelte';
 </script>
 
 <section id="instructor" use:fx class="relative overflow-hidden py-28 md:py-40">

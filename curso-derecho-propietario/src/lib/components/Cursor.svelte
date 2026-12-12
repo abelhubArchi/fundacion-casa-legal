@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { gsap, MQ, prefersReduced } from '#lib/motion.ts';
+	import { gsap, MQ, prefersReduced } from '#curso/motion.ts';
 
 	let dot: HTMLDivElement;
 	let ring: HTMLDivElement;

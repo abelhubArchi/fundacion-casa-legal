@@ -121,3 +121,13 @@ Hasta entonces, el código de verificación se calcula a partir del nombre y el 
 - No hay testimonios, cifras de asistentes ni cupos limitados inventados.
 - La autoridad se apoya solo en datos públicos de Hugo: doctorado UMSA 2018, maestría UASB 2015, autor del Tratado y fundador de Casa Legal Inmobiliaria.
 - La ilustración del Folio Real y el pase de acceso están marcados como ilustrativos.
+
+## Dentro del proyecto de la Fundación
+
+El curso vive dentro del repositorio de la Fundación y usa sus mismas dependencias (no tiene `package.json` propio). Todos los comandos se ejecutan desde la carpeta `fundacioncasalegal`:
+
+```bash
+npm run dev:curso      # curso en http://localhost:5191/fundacion/derecho-propietario/
+npm run build:vercel   # Fundación + curso juntos en dist/
+npm run marketing      # regenera las imágenes del kit de marketing
+```

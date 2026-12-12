@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { site, event, waLink } from '#lib/site.ts';
+	import { site, event, waLink } from '#curso/site.ts';
 	import Logo from './Logo.svelte';
 	import Icon from './Icon.svelte';
 	import { onMount } from 'svelte';
 	import { asset } from '$app/paths';
-	import { gsap, prefersReduced } from '#lib/motion.ts';
+	import { gsap, prefersReduced } from '#curso/motion.ts';
 	const year = new Date(event.startISO).getFullYear();
 
 	let root: HTMLElement;

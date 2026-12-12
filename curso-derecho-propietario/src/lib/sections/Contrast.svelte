@@ -4,9 +4,9 @@
 	 * + tabla "Lo que te ocultan / Lo que vas a dominar".
 	 */
 	import { onMount } from 'svelte';
-	import { contrast } from '#lib/site.ts';
-	import { fx } from '#lib/fx.ts';
-	import Icon from '#lib/components/Icon.svelte';
+	import { contrast } from '#curso/site.ts';
+	import { fx } from '#curso/fx.ts';
+	import Icon from '#curso/components/Icon.svelte';
 
 	let pos = $state(50);
 	let box: HTMLDivElement;

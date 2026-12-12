@@ -1,4 +1,4 @@
-import { absUrl } from '#lib/seo.ts';
+import { absUrl } from '#curso/seo.ts';
 
 export const prerender = true;
 export const trailingSlash = 'never';

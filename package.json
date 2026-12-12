@@ -10,7 +10,9 @@
 		"prepare": "svelte-kit sync || echo ''",
 		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
 		"build:todo": "node scripts/build-todo.mjs",
-		"build:vercel": "node scripts/vercel-build.mjs"
+		"build:vercel": "node scripts/vercel-build.mjs",
+		"dev:curso": "cd curso-derecho-propietario && vite dev --port 5191",
+		"marketing": "node curso-derecho-propietario/marketing/src/build.mjs"
 	},
 	"devDependencies": {
 		"@sveltejs/adapter-static": "^4.0.1",
@@ -19,6 +21,7 @@
 		"@tailwindcss/vite": "^4.3.5",
 		"@types/node": "^26.6.11",
 		"@types/three": "^0.187.0",
+		"qrcode": "^1.5.4",
 		"sharp": "^0.35.6",
 		"svelte": "^5.60.2",
 		"svelte-check": "^4.7.9",
@@ -33,7 +36,9 @@
 	},
 	"imports": {
 		"#lib": "./src/lib",
-		"#lib/*": "./src/lib/*"
+		"#lib/*": "./src/lib/*",
+		"#curso": "./curso-derecho-propietario/src/lib",
+		"#curso/*": "./curso-derecho-propietario/src/lib/*"
 	},
 	"engines": {
 		"node": ">=22"

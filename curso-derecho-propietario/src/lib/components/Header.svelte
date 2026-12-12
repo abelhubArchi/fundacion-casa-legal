@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { site, event, departments } from '#lib/site.ts';
-	import { scrollToTarget } from '#lib/motion.ts';
+	import { site, event, departments } from '#curso/site.ts';
+	import { scrollToTarget } from '#curso/motion.ts';
 	import Logo from './Logo.svelte';
 	import Icon from './Icon.svelte';
 	import Countdown from './Countdown.svelte';

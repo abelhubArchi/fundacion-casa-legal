@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { modules } from '#lib/site.ts';
-	import { fx } from '#lib/fx.ts';
-	import { gsap, ScrollTrigger, MQ, prefersReduced, scrollToTarget } from '#lib/motion.ts';
-	import Icon from '#lib/components/Icon.svelte';
+	import { modules } from '#curso/site.ts';
+	import { fx } from '#curso/fx.ts';
+	import { gsap, ScrollTrigger, MQ, prefersReduced, scrollToTarget } from '#curso/motion.ts';
+	import Icon from '#curso/components/Icon.svelte';
 
 	let root: HTMLElement;
 	let active = $state(0);

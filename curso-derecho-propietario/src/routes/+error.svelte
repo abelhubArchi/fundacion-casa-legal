@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { page } from '$app/state';
-	import { href } from '#lib/links.ts';
+	import { href } from '#curso/links.ts';
 </script>
 
 <svelte:head><title>Página no encontrada · Fundación Casa Legal</title><meta name="robots" content="noindex" /></svelte:head>

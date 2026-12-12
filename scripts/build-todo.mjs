@@ -18,7 +18,7 @@ console.log(`\n▸ Fundación (base ${base || '/'})`);
 run('npx vite build', process.cwd(), { BASE_PATH: base });
 
 console.log(`\n▸ Curso (base ${base}/derecho-propietario)`);
-run('npx vite build', courseDir, { BASE_PATH: `${base}/derecho-propietario` });
+run(`"${resolve('node_modules/.bin/vite')}" build`, courseDir, { BASE_PATH: `${base}/derecho-propietario` });
 
 const target = resolve('build/derecho-propietario');
 rmSync(target, { recursive: true, force: true });

@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { risks } from '#lib/site.ts';
-	import { fx } from '#lib/fx.ts';
-	import Icon from '#lib/components/Icon.svelte';
+	import { risks } from '#curso/site.ts';
+	import { fx } from '#curso/fx.ts';
+	import Icon from '#curso/components/Icon.svelte';
 
 	let flipped = $state<boolean[]>(risks.map(() => false));
 </script>

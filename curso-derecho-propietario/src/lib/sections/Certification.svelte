@@ -6,12 +6,12 @@
 	 * Sin servidor: el pago real se integra cambiando `certification.paymentMode` (ver README).
 	 */
 	import { onMount, tick } from 'svelte';
-	import { site, certification as C, exam, waLink } from '#lib/site.ts';
-	import { fx } from '#lib/fx.ts';
-	import { gsap, prefersReduced, scrollToTarget } from '#lib/motion.ts';
-	import { clock, phaseAt } from '#lib/state.svelte.ts';
-	import Icon from '#lib/components/Icon.svelte';
-	import Certificate from '#lib/components/Certificate.svelte';
+	import { site, certification as C, exam, waLink } from '#curso/site.ts';
+	import { fx } from '#curso/fx.ts';
+	import { gsap, prefersReduced, scrollToTarget } from '#curso/motion.ts';
+	import { clock, phaseAt } from '#curso/state.svelte.ts';
+	import Icon from '#curso/components/Icon.svelte';
+	import Certificate from '#curso/components/Certificate.svelte';
 
 	type Stage = 'datos' | 'examen' | 'resultado' | 'pago' | 'certificado';
 	const KEY = 'fcl-dp-cert';

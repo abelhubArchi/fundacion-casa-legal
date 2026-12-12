@@ -1,6 +1,6 @@
 <script lang="ts">
 	/** Tipografía gigante que se cruza con el scroll (parallax horizontal en sentidos opuestos) */
-	import { fx } from '#lib/fx.ts';
+	import { fx } from '#curso/fx.ts';
 	const rows = [
 		{ t: 'Compra segura · Herencia clara · Compra segura · Herencia clara', s: -0.5, c: 'solid' },
 		{ t: 'Anticrético respaldado · Título inscrito · Anticrético respaldado', s: 0.55, c: 'outline' },

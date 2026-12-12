@@ -3,7 +3,7 @@
 	 * Certificado de Valor (vista previa imprimible, A4 apaisado).
 	 * Todo se dimensiona en unidades cqw para que escale igual en pantalla y al imprimir.
 	 */
-	import { site, certification } from '#lib/site.ts';
+	import { site, certification } from '#curso/site.ts';
 	import { asset } from '$app/paths';
 	import Seal from './Seal.svelte';
 

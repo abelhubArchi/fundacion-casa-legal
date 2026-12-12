@@ -1,21 +1,21 @@
 <script lang="ts">
-	import { site, event } from '#lib/site.ts';
-	import { fx, scaleIn } from '#lib/fx.ts';
-	import Journey from '#lib/sections/Journey.svelte';
-	import Echo from '#lib/sections/Echo.svelte';
-	import { scrollToTarget } from '#lib/motion.ts';
-	import Seo from '#lib/components/Seo.svelte';
-	import Countdown from '#lib/components/Countdown.svelte';
-	import Icon from '#lib/components/Icon.svelte';
-	import Hero from '#lib/sections/Hero.svelte';
-	import Stakes from '#lib/sections/Stakes.svelte';
-	import Syllabus from '#lib/sections/Syllabus.svelte';
-	import Contrast from '#lib/sections/Contrast.svelte';
-	import SelfCheck from '#lib/sections/SelfCheck.svelte';
-	import Instructor from '#lib/sections/Instructor.svelte';
-	import Reserve from '#lib/sections/Reserve.svelte';
-	import Faq from '#lib/sections/Faq.svelte';
-	import Certification from '#lib/sections/Certification.svelte';
+	import { site, event } from '#curso/site.ts';
+	import { fx, scaleIn } from '#curso/fx.ts';
+	import Journey from '#curso/sections/Journey.svelte';
+	import Echo from '#curso/sections/Echo.svelte';
+	import { scrollToTarget } from '#curso/motion.ts';
+	import Seo from '#curso/components/Seo.svelte';
+	import Countdown from '#curso/components/Countdown.svelte';
+	import Icon from '#curso/components/Icon.svelte';
+	import Hero from '#curso/sections/Hero.svelte';
+	import Stakes from '#curso/sections/Stakes.svelte';
+	import Syllabus from '#curso/sections/Syllabus.svelte';
+	import Contrast from '#curso/sections/Contrast.svelte';
+	import SelfCheck from '#curso/sections/SelfCheck.svelte';
+	import Instructor from '#curso/sections/Instructor.svelte';
+	import Reserve from '#curso/sections/Reserve.svelte';
+	import Faq from '#curso/sections/Faq.svelte';
+	import Certification from '#curso/sections/Certification.svelte';
 
 	const words = ['Folio Real', 'Saneamiento', 'Anticrético', 'Catastro', 'Herencias', 'Preventas', 'Gravámenes', 'Derechos Reales'];
 </script>

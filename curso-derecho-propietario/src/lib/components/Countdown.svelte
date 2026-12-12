@@ -3,7 +3,7 @@
 	 * Contador regresivo hacia el lunes 21 de diciembre, 20:00 (Bolivia).
 	 * Cada dígito "rueda" al cambiar. Muestra "EN VIVO" durante la sesión.
 	 */
-	import { clock, remaining, phaseAt, pad } from '#lib/state.svelte.ts';
+	import { clock, remaining, phaseAt, pad } from '#curso/state.svelte.ts';
 
 	let { variant = 'hero' }: { variant?: 'hero' | 'mini' } = $props();
 

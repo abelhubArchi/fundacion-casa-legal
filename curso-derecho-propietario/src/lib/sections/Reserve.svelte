@@ -3,12 +3,12 @@
 	 * Evento + reserva. La reserva abre WhatsApp con un mensaje listo para enviar
 	 * a la Fundación (no hay servidor: nada se guarda en esta página).
 	 */
-	import { site, event, departments, audience, waLink } from '#lib/site.ts';
-	import { fx } from '#lib/fx.ts';
-	import { googleCalendarUrl, downloadIcs } from '#lib/calendar.ts';
-	import Icon from '#lib/components/Icon.svelte';
-	import Seal from '#lib/components/Seal.svelte';
-	import Countdown from '#lib/components/Countdown.svelte';
+	import { site, event, departments, audience, waLink } from '#curso/site.ts';
+	import { fx } from '#curso/fx.ts';
+	import { googleCalendarUrl, downloadIcs } from '#curso/calendar.ts';
+	import Icon from '#curso/components/Icon.svelte';
+	import Seal from '#curso/components/Seal.svelte';
+	import Countdown from '#curso/components/Countdown.svelte';
 
 	const concerns = ['Comprar un inmueble', 'Vender un inmueble', 'Una herencia', 'Un anticrético', 'Lotes o preventas', 'Sanear mis papeles', 'Aprender / uso profesional'];
 

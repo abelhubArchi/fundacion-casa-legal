@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { faq } from '#lib/site.ts';
-	import { fx } from '#lib/fx.ts';
-	import Icon from '#lib/components/Icon.svelte';
+	import { faq } from '#curso/site.ts';
+	import { fx } from '#curso/fx.ts';
+	import Icon from '#curso/components/Icon.svelte';
 	let open = $state<number | null>(0);
 </script>
 

@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { asset } from '$app/paths';
-	import { site, event } from '#lib/site.ts';
-	import { gsap, SplitText, prefersReduced, scrollToTarget } from '#lib/motion.ts';
-	import { fx } from '#lib/fx.ts';
-	import { START } from '#lib/state.svelte.ts';
-	import Countdown from '#lib/components/Countdown.svelte';
-	import FolioCard from '#lib/components/FolioCard.svelte';
-	import Icon from '#lib/components/Icon.svelte';
+	import { site, event } from '#curso/site.ts';
+	import { gsap, SplitText, prefersReduced, scrollToTarget } from '#curso/motion.ts';
+	import { fx } from '#curso/fx.ts';
+	import { START } from '#curso/state.svelte.ts';
+	import Countdown from '#curso/components/Countdown.svelte';
+	import FolioCard from '#curso/components/FolioCard.svelte';
+	import Icon from '#curso/components/Icon.svelte';
 
 	let root: HTMLElement;
 	let title: HTMLHeadingElement;
