@@ -15,21 +15,26 @@
 
 	onMount(() => {
 		if (prefersReduced()) return;
-		const split = SplitText.create(title.querySelectorAll('.h-line'), { type: 'chars', charsClass: 'h-char' });
-		const fades = section.querySelectorAll('.h-fade');
-		gsap.set(split.chars, { yPercent: 115, rotate: 6 });
-		gsap.set(fades, { autoAlpha: 0, y: 24 });
+		// Si el JavaScript llegó tarde (celular lento), el texto ya está a la vista: no se oculta para animarlo de nuevo
+		const late = performance.now() > 2500;
+		let split: ReturnType<typeof SplitText.create> | null = null;
+		if (!late) {
+			split = SplitText.create(title.querySelectorAll('.h-line'), { type: 'chars', charsClass: 'h-char' });
+			const fades = section.querySelectorAll('.h-fade');
+			gsap.set(split.chars, { yPercent: 115, rotate: 6 });
+			gsap.set(fades, { autoAlpha: 0, y: 24 });
 
-		intro = gsap
-			.timeline({ paused: true })
-			.to(split.chars, { yPercent: 0, rotate: 0, duration: 1.4, stagger: 0.022, ease: 'expo.out' })
-			.to(fades, { autoAlpha: 1, y: 0, duration: 1.1, stagger: 0.1 }, 0.5)
-			.fromTo(
-				section.querySelector('.h-motto'),
-				{ scrambleText: { text: ' ' } },
-				{ scrambleText: { text: site.motto, chars: 'abcdefghijklmnñopqrstuvwxyz', speed: 0.6 }, duration: 2, ease: 'none' },
-				0.9
-			);
+			intro = gsap
+				.timeline({ paused: true })
+				.to(split.chars, { yPercent: 0, rotate: 0, duration: 1.4, stagger: 0.022, ease: 'expo.out' })
+				.to(fades, { autoAlpha: 1, y: 0, duration: 1.1, stagger: 0.1 }, 0.5)
+				.fromTo(
+					section.querySelector('.h-motto'),
+					{ scrambleText: { text: ' ' } },
+					{ scrambleText: { text: site.motto, chars: 'abcdefghijklmnñopqrstuvwxyz', speed: 0.6 }, duration: 2, ease: 'none' },
+					0.9
+				);
+		}
 
 		const mm = gsap.matchMedia();
 		mm.add(MQ.motion, () => {
@@ -52,7 +57,7 @@
 		return () => {
 			intro?.kill();
 			mm.revert();
-			split.revert();
+			split?.revert();
 		};
 	});
 

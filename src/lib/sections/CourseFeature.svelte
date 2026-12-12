@@ -38,7 +38,7 @@
 		<div class="wrap relative">
 			<div class="card relative overflow-hidden rounded-[2.5rem] p-7 md:p-14" data-reveal>
 				<div class="pointer-events-none absolute inset-0 grid place-items-center" aria-hidden="true">
-					<img src={asset('brand/logo-mark-640.webp')} alt="" class="emblem w-[min(40rem,110%)]" data-parallax="-0.45" />
+					<img src={asset('brand/logo-mark-640.webp')} srcset="{asset('brand/logo-mark-320.webp')} 320w, {asset('brand/logo-mark-640.webp')} 640w" sizes="(max-width: 767px) 90vw, 40rem" alt="" loading="lazy" decoding="async" class="emblem w-[min(40rem,110%)]" data-parallax="-0.45" />
 				</div>
 				<svg class="house pointer-events-none absolute -right-10 -bottom-10 w-[28rem] opacity-30 md:opacity-50" viewBox="0 0 300 260" fill="none" stroke="url(#cf-g)" stroke-width="1.3" data-draw aria-hidden="true">
 					<defs>

@@ -47,7 +47,10 @@
 	}
 </script>
 
-<svelte:head><meta name="theme-color" content="#050d1a" /></svelte:head>
+<svelte:head>
+	<meta name="theme-color" content="#050d1a" />
+	<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..700&family=Pinyon+Script&display=swap" rel="stylesheet" />
+</svelte:head>
 
 <Cursor />
 <Header />

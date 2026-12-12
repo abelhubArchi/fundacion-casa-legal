@@ -9,7 +9,7 @@
 		id = 'logo'
 	}: { size?: number; wordmark?: boolean; class?: string; id?: string } = $props();
 
-	const src = $derived(asset(size > 80 ? 'brand/logo-mark-640.webp' : 'brand/logo-mark-160.webp'));
+	const src = $derived(asset(size > 160 ? 'brand/logo-mark-640.webp' : size > 80 ? 'brand/logo-mark-320.webp' : 'brand/logo-mark-160.webp'));
 </script>
 
 <span class="inline-flex items-center gap-3 {klass}" data-logo={id}>

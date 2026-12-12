@@ -19,29 +19,49 @@
 			sessionStorage.setItem('cl-loaded', '1');
 		} catch {}
 
-		if (prefersReduced() || seen) {
-			gsap.to(el!, { autoAlpha: 0, duration: prefersReduced() ? 0.01 : 0.5, onComplete: finish });
+		// si el JS llegó tarde, la cortina ya se retiró sola por CSS: no repetirla
+		if (prefersReduced() || seen || performance.now() > 1300) {
+			finish();
 			return;
 		}
 
+		// Entrada breve (≈1,2 s). El CSS la retira solo aunque el JavaScript tarde en cargar.
+		el!.style.animation = 'none';
 		const obj = { v: 0 };
 		const tl = gsap.timeline({ onComplete: finish });
 		tl.fromTo(
 			el!.querySelector('.logo-mark'),
-			{ clipPath: 'inset(100% 0% 0% 0%)', scale: 0.85, filter: 'brightness(2.2)' },
-			{ clipPath: 'inset(0% 0% 0% 0%)', scale: 1, filter: 'brightness(1)', duration: 1.6, ease: 'expo.out' },
+			{ clipPath: 'inset(100% 0% 0% 0%)', scale: 0.9 },
+			{ clipPath: 'inset(0% 0% 0% 0%)', scale: 1, duration: 0.7, ease: 'expo.out' },
 			0
 		)
-			.from(el!.querySelectorAll('.ld-word'), { yPercent: 110, stagger: 0.08, duration: 1 }, 0.5)
-			.to(obj, { v: 100, duration: 1.9, ease: 'power2.inOut', onUpdate: () => (counter!.textContent = String(Math.round(obj.v)).padStart(3, '0')) }, 0)
-			.to(el!.querySelector('.ld-inner'), { y: -40, autoAlpha: 0, duration: 0.6, ease: 'power2.in' }, 2.05)
-			.to(el!, { clipPath: 'inset(0% 0% 100% 0%)', duration: 1.1, ease: 'expo.inOut' }, 2.3)
-			.add(() => (ui.ready = true), 2.6);
+			.from(el!.querySelectorAll('.ld-word'), { yPercent: 110, stagger: 0.06, duration: 0.6 }, 0.15)
+			.to(obj, { v: 100, duration: 0.8, ease: 'power2.inOut', onUpdate: () => (counter!.textContent = String(Math.round(obj.v)).padStart(3, '0')) }, 0)
+			.to(el!.querySelector('.ld-inner'), { y: -30, autoAlpha: 0, duration: 0.35, ease: 'power2.in' }, 0.75)
+			.to(el!, { clipPath: 'inset(0% 0% 100% 0%)', duration: 0.6, ease: 'expo.inOut' }, 0.9)
+			.add(() => (ui.ready = true), 0.95);
 		return () => tl.kill();
 	});
 </script>
 
 <noscript><style>.cl-loader{display:none!important}</style></noscript>
+
+<style>
+	/* Seguro: si el JavaScript tarda (celulares, 3G), la cortina se retira sola a los 1,4 s */
+	.cl-loader {
+		animation: cl-out 0.5s ease 1.4s forwards;
+	}
+	:global(html.no-loader) .cl-loader {
+		display: none;
+	}
+	@keyframes cl-out {
+		to {
+			opacity: 0;
+			visibility: hidden;
+			pointer-events: none;
+		}
+	}
+</style>
 
 {#if !gone}
 	<div

@@ -243,10 +243,25 @@
 			}
 		};
 
+		// En celulares, equipos modestos o con ahorro de datos no se descarga three.js (~750 KB):
+		// se muestra el fondo estático, que carga al instante.
+		const nav = navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string }; deviceMemory?: number };
+		const lite =
+			window.matchMedia('(max-width: 1023.98px), (pointer: coarse)').matches ||
+			prefersReduced() ||
+			nav.connection?.saveData === true ||
+			/(^|-)2g|3g/.test(nav.connection?.effectiveType ?? '') ||
+			(nav.deviceMemory ?? 8) < 4 ||
+			(navigator.hardwareConcurrency ?? 8) < 4;
+		if (lite) {
+			failed = true;
+			return;
+		}
+
 		// Carga diferida: cuando el navegador esté libre
 		const w = window as Window & { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => number };
-		if (w.requestIdleCallback) w.requestIdleCallback(start, { timeout: 1200 });
-		else setTimeout(start, 300);
+		if (w.requestIdleCallback) w.requestIdleCallback(start, { timeout: 2500 });
+		else setTimeout(start, 1200);
 
 		return () => {
 			disposed = true;
